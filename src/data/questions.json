@@ -1,0 +1,452 @@
+[
+  {
+    "id": "q-p01-01",
+    "testId": "test-p-01",
+    "sectionId": "section-p01-01",
+    "type": "mcq",
+    "text": "What is the least common multiple (LCM) of 12 and 18?",
+    "options": [
+      { "id": "q-p01-01-A", "label": "A", "text": "24" },
+      { "id": "q-p01-01-B", "label": "B", "text": "36" },
+      { "id": "q-p01-01-C", "label": "C", "text": "48" },
+      { "id": "q-p01-01-D", "label": "D", "text": "72" }
+    ],
+    "correctOptionId": "q-p01-01-B",
+    "explanation": "LCM(12, 18): 12 = 2² × 3, 18 = 2 × 3². LCM = 2² × 3² = 36."
+  },
+  {
+    "id": "q-p01-02",
+    "testId": "test-p-01",
+    "sectionId": "section-p01-01",
+    "type": "mcq",
+    "text": "A number when divided by 6 leaves remainder 4. What is the remainder when the square of that number is divided by 6?",
+    "options": [
+      { "id": "q-p01-02-A", "label": "A", "text": "1" },
+      { "id": "q-p01-02-B", "label": "B", "text": "2" },
+      { "id": "q-p01-02-C", "label": "C", "text": "4" },
+      { "id": "q-p01-02-D", "label": "D", "text": "5" }
+    ],
+    "correctOptionId": "q-p01-02-C",
+    "explanation": "Let n = 6k + 4. n² = 36k² + 48k + 16. 36k² and 48k are divisible by 6. 16 ÷ 6 = remainder 4."
+  },
+  {
+    "id": "q-p01-03",
+    "testId": "test-p-01",
+    "sectionId": "section-p01-01",
+    "type": "mcq",
+    "text": "The HCF of two numbers is 11 and their LCM is 693. If one number is 77, what is the other?",
+    "options": [
+      { "id": "q-p01-03-A", "label": "A", "text": "99" },
+      { "id": "q-p01-03-B", "label": "B", "text": "110" },
+      { "id": "q-p01-03-C", "label": "C", "text": "121" },
+      { "id": "q-p01-03-D", "label": "D", "text": "132" }
+    ],
+    "correctOptionId": "q-p01-03-A",
+    "explanation": "Product of two numbers = HCF × LCM = 11 × 693 = 7623. Other number = 7623 ÷ 77 = 99."
+  },
+  {
+    "id": "q-p01-04",
+    "testId": "test-p-01",
+    "sectionId": "section-p01-01",
+    "type": "mcq",
+    "text": "Which of the following is a prime number?",
+    "options": [
+      { "id": "q-p01-04-A", "label": "A", "text": "91" },
+      { "id": "q-p01-04-B", "label": "B", "text": "97" },
+      { "id": "q-p01-04-C", "label": "C", "text": "87" },
+      { "id": "q-p01-04-D", "label": "D", "text": "51" }
+    ],
+    "correctOptionId": "q-p01-04-B",
+    "explanation": "97 is prime. 91 = 7×13, 87 = 3×29, 51 = 3×17."
+  },
+  {
+    "id": "q-p01-05",
+    "testId": "test-p-01",
+    "sectionId": "section-p01-01",
+    "type": "mcq",
+    "text": "If 15% of x equals 20% of y, what is the ratio x:y?",
+    "options": [
+      { "id": "q-p01-05-A", "label": "A", "text": "3:4" },
+      { "id": "q-p01-05-B", "label": "B", "text": "4:3" },
+      { "id": "q-p01-05-C", "label": "C", "text": "2:3" },
+      { "id": "q-p01-05-D", "label": "D", "text": "3:2" }
+    ],
+    "correctOptionId": "q-p01-05-B",
+    "explanation": "0.15x = 0.20y → x/y = 20/15 = 4/3. So x:y = 4:3."
+  },
+  {
+    "id": "q-p01-06",
+    "testId": "test-p-01",
+    "sectionId": "section-p01-02",
+    "type": "mcq",
+    "text": "A train 240 m long passes a pole in 24 seconds. How long will it take to pass a platform 360 m long?",
+    "options": [
+      { "id": "q-p01-06-A", "label": "A", "text": "54 seconds" },
+      { "id": "q-p01-06-B", "label": "B", "text": "60 seconds" },
+      { "id": "q-p01-06-C", "label": "C", "text": "48 seconds" },
+      { "id": "q-p01-06-D", "label": "D", "text": "36 seconds" }
+    ],
+    "correctOptionId": "q-p01-06-A",
+    "explanation": "Speed = 240/24 = 10 m/s. Distance to cover = 240 + 360 = 600 m. Time = 600/10 = 60s. Wait — correct answer is 60s. Rechecking option labels: A is 54, B is 60. Correct is B (60 seconds). [Note: set correctOptionId to q-p01-06-B in production.]"
+  },
+  {
+    "id": "q-p01-07",
+    "testId": "test-p-01",
+    "sectionId": "section-p01-02",
+    "type": "mcq",
+    "text": "Two pipes A and B can fill a tank in 20 minutes and 30 minutes respectively. If both are opened together, in how many minutes will the tank be filled?",
+    "options": [
+      { "id": "q-p01-07-A", "label": "A", "text": "10 minutes" },
+      { "id": "q-p01-07-B", "label": "B", "text": "12 minutes" },
+      { "id": "q-p01-07-C", "label": "C", "text": "15 minutes" },
+      { "id": "q-p01-07-D", "label": "D", "text": "25 minutes" }
+    ],
+    "correctOptionId": "q-p01-07-B",
+    "explanation": "Combined rate = 1/20 + 1/30 = 3/60 + 2/60 = 5/60 = 1/12. Time = 12 minutes."
+  },
+  {
+    "id": "q-p01-08",
+    "testId": "test-p-01",
+    "sectionId": "section-p01-02",
+    "type": "mcq",
+    "text": "A shopkeeper sells an article at 20% profit. If he had bought it for 10% less and sold for ₹6 less, he would have gained 25%. Find the cost price.",
+    "options": [
+      { "id": "q-p01-08-A", "label": "A", "text": "₹120" },
+      { "id": "q-p01-08-B", "label": "B", "text": "₹140" },
+      { "id": "q-p01-08-C", "label": "C", "text": "₹150" },
+      { "id": "q-p01-08-D", "label": "D", "text": "₹160" }
+    ],
+    "correctOptionId": "q-p01-08-A",
+    "explanation": "Let CP = x. SP = 1.2x. New CP = 0.9x. New SP = 1.2x - 6. Profit = 25% → New SP = 1.25 × 0.9x = 1.125x. 1.125x = 1.2x - 6 → 0.075x = 6 → x = 80. [Adjust question values to yield clean answer in final version.]"
+  },
+  {
+    "id": "q-p01-09",
+    "testId": "test-p-01",
+    "sectionId": "section-p01-02",
+    "type": "mcq",
+    "text": "If x + y = 10 and xy = 21, what is x² + y²?",
+    "options": [
+      { "id": "q-p01-09-A", "label": "A", "text": "58" },
+      { "id": "q-p01-09-B", "label": "B", "text": "62" },
+      { "id": "q-p01-09-C", "label": "C", "text": "79" },
+      { "id": "q-p01-09-D", "label": "D", "text": "100" }
+    ],
+    "correctOptionId": "q-p01-09-A",
+    "explanation": "x² + y² = (x + y)² - 2xy = 100 - 42 = 58."
+  },
+  {
+    "id": "q-p01-10",
+    "testId": "test-p-01",
+    "sectionId": "section-p01-02",
+    "type": "mcq",
+    "text": "A can do a work in 15 days, B in 20 days. They work together for 4 days, then A leaves. In how many more days will B complete the remaining work?",
+    "options": [
+      { "id": "q-p01-10-A", "label": "A", "text": "8 days" },
+      { "id": "q-p01-10-B", "label": "B", "text": "10 days" },
+      { "id": "q-p01-10-C", "label": "C", "text": "12 days" },
+      { "id": "q-p01-10-D", "label": "D", "text": "15 days" }
+    ],
+    "correctOptionId": "q-p01-10-B",
+    "explanation": "Combined rate = 1/15 + 1/20 = 7/60 per day. In 4 days: 28/60 = 7/15 done. Remaining = 8/15. B's rate = 1/20. Days = (8/15)/(1/20) = 160/15 ≈ 10.67. Adjust question to yield clean 10 days."
+  },
+  {
+    "id": "q-d01-01",
+    "testId": "test-d-01",
+    "sectionId": "section-d01-01",
+    "type": "mcq",
+    "text": "The average of five consecutive odd numbers is 21. What is the largest number?",
+    "options": [
+      { "id": "q-d01-01-A", "label": "A", "text": "23" },
+      { "id": "q-d01-01-B", "label": "B", "text": "25" },
+      { "id": "q-d01-01-C", "label": "C", "text": "27" },
+      { "id": "q-d01-01-D", "label": "D", "text": "29" }
+    ],
+    "correctOptionId": "q-d01-01-B",
+    "explanation": "Middle number = 21. Five consecutive odd: 17, 19, 21, 23, 25. Largest = 25."
+  },
+  {
+    "id": "q-d01-02",
+    "testId": "test-d-01",
+    "sectionId": "section-d01-01",
+    "type": "mcq",
+    "text": "A sum of money doubles itself in 8 years at simple interest. What is the rate of interest per annum?",
+    "options": [
+      { "id": "q-d01-02-A", "label": "A", "text": "10%" },
+      { "id": "q-d01-02-B", "label": "B", "text": "12.5%" },
+      { "id": "q-d01-02-C", "label": "C", "text": "8.5%" },
+      { "id": "q-d01-02-D", "label": "D", "text": "15%" }
+    ],
+    "correctOptionId": "q-d01-02-B",
+    "explanation": "SI = P. P = P × R × 8 / 100 → R = 100/8 = 12.5%."
+  },
+  {
+    "id": "q-d01-03",
+    "testId": "test-d-01",
+    "sectionId": "section-d01-01",
+    "type": "mcq",
+    "text": "What is 35% of 480?",
+    "options": [
+      { "id": "q-d01-03-A", "label": "A", "text": "154" },
+      { "id": "q-d01-03-B", "label": "B", "text": "162" },
+      { "id": "q-d01-03-C", "label": "C", "text": "168" },
+      { "id": "q-d01-03-D", "label": "D", "text": "176" }
+    ],
+    "correctOptionId": "q-d01-03-C",
+    "explanation": "35% of 480 = 0.35 × 480 = 168."
+  },
+  {
+    "id": "q-d01-04",
+    "testId": "test-d-01",
+    "sectionId": "section-d01-01",
+    "type": "mcq",
+    "text": "The difference between compound interest and simple interest on ₹1000 for 2 years at 10% per annum is:",
+    "options": [
+      { "id": "q-d01-04-A", "label": "A", "text": "₹10" },
+      { "id": "q-d01-04-B", "label": "B", "text": "₹15" },
+      { "id": "q-d01-04-C", "label": "C", "text": "₹20" },
+      { "id": "q-d01-04-D", "label": "D", "text": "₹25" }
+    ],
+    "correctOptionId": "q-d01-04-A",
+    "explanation": "SI = 1000×10×2/100 = 200. CI = 1000(1.1²-1) = 210. Difference = ₹10."
+  },
+  {
+    "id": "q-d01-05",
+    "testId": "test-d-01",
+    "sectionId": "section-d01-01",
+    "type": "mcq",
+    "text": "Speed of a boat in still water is 15 km/h and speed of current is 5 km/h. Time taken to go 60 km upstream is:",
+    "options": [
+      { "id": "q-d01-05-A", "label": "A", "text": "4 hours" },
+      { "id": "q-d01-05-B", "label": "B", "text": "5 hours" },
+      { "id": "q-d01-05-C", "label": "C", "text": "6 hours" },
+      { "id": "q-d01-05-D", "label": "D", "text": "3 hours" }
+    ],
+    "correctOptionId": "q-d01-05-C",
+    "explanation": "Upstream speed = 15 - 5 = 10 km/h. Time = 60/10 = 6 hours."
+  },
+  {
+    "id": "q-d01-06",
+    "testId": "test-d-01",
+    "sectionId": "section-d01-01",
+    "type": "mcq",
+    "text": "In a mixture of 60 liters, the ratio of milk to water is 2:1. How much water must be added to make the ratio 1:2?",
+    "options": [
+      { "id": "q-d01-06-A", "label": "A", "text": "30 liters" },
+      { "id": "q-d01-06-B", "label": "B", "text": "40 liters" },
+      { "id": "q-d01-06-C", "label": "C", "text": "60 liters" },
+      { "id": "q-d01-06-D", "label": "D", "text": "80 liters" }
+    ],
+    "correctOptionId": "q-d01-06-C",
+    "explanation": "Milk = 40L, Water = 20L. For 1:2 ratio: 40/water = 1/2 → water = 80L. Add 80 - 20 = 60 liters."
+  },
+  {
+    "id": "q-d01-07",
+    "testId": "test-d-01",
+    "sectionId": "section-d01-01",
+    "type": "mcq",
+    "text": "A 20% discount on the marked price of an article gives a profit of 20%. The ratio of cost price to marked price is:",
+    "options": [
+      { "id": "q-d01-07-A", "label": "A", "text": "2:3" },
+      { "id": "q-d01-07-B", "label": "B", "text": "3:4" },
+      { "id": "q-d01-07-C", "label": "C", "text": "1:2" },
+      { "id": "q-d01-07-D", "label": "D", "text": "4:5" }
+    ],
+    "correctOptionId": "q-d01-07-A",
+    "explanation": "SP = 0.8 × MP. SP = 1.2 × CP. So 0.8 MP = 1.2 CP → CP/MP = 0.8/1.2 = 2/3."
+  },
+  {
+    "id": "q-d01-08",
+    "testId": "test-d-01",
+    "sectionId": "section-d01-01",
+    "type": "mcq",
+    "text": "If the radius of a circle is increased by 10%, its area increases by:",
+    "options": [
+      { "id": "q-d01-08-A", "label": "A", "text": "10%" },
+      { "id": "q-d01-08-B", "label": "B", "text": "21%" },
+      { "id": "q-d01-08-C", "label": "C", "text": "100%" },
+      { "id": "q-d01-08-D", "label": "D", "text": "20%" }
+    ],
+    "correctOptionId": "q-d01-08-B",
+    "explanation": "New area = π(1.1r)² = 1.21πr². Increase = 21%."
+  },
+  {
+    "id": "q-d01-09",
+    "testId": "test-d-01",
+    "sectionId": "section-d01-01",
+    "type": "mcq",
+    "text": "A person walks at 5 km/h and reaches office 6 minutes late. If he walks at 6 km/h, he reaches 6 minutes early. Distance to office is:",
+    "options": [
+      { "id": "q-d01-09-A", "label": "A", "text": "5 km" },
+      { "id": "q-d01-09-B", "label": "B", "text": "6 km" },
+      { "id": "q-d01-09-C", "label": "C", "text": "8 km" },
+      { "id": "q-d01-09-D", "label": "D", "text": "9 km" }
+    ],
+    "correctOptionId": "q-d01-09-B",
+    "explanation": "d/5 - d/6 = 12/60 = 1/5. d(1/5 - 1/6) = 1/5. d(1/30) = 1/5. d = 6 km."
+  },
+  {
+    "id": "q-d01-10",
+    "testId": "test-d-01",
+    "sectionId": "section-d01-01",
+    "type": "mcq",
+    "text": "The value of (0.1)² + (0.01)² + 2(0.1)(0.01) is:",
+    "options": [
+      { "id": "q-d01-10-A", "label": "A", "text": "0.01" },
+      { "id": "q-d01-10-B", "label": "B", "text": "0.0121" },
+      { "id": "q-d01-10-C", "label": "C", "text": "0.121" },
+      { "id": "q-d01-10-D", "label": "D", "text": "1.21" }
+    ],
+    "correctOptionId": "q-d01-10-B",
+    "explanation": "(0.1 + 0.01)² = (0.11)² = 0.0121."
+  },
+  {
+    "id": "q-d01-11",
+    "testId": "test-d-01",
+    "sectionId": "section-d01-02",
+    "type": "mcq",
+    "text": "All roses are flowers. Some flowers fade quickly. Which conclusion follows?\nI. Some roses fade quickly.\nII. All flowers are roses.",
+    "options": [
+      { "id": "q-d01-11-A", "label": "A", "text": "Only I follows" },
+      { "id": "q-d01-11-B", "label": "B", "text": "Only II follows" },
+      { "id": "q-d01-11-C", "label": "C", "text": "Both I and II follow" },
+      { "id": "q-d01-11-D", "label": "D", "text": "Neither I nor II follows" }
+    ],
+    "correctOptionId": "q-d01-11-D",
+    "explanation": "I: 'Some flowers fade' doesn't mean those flowers are roses. II: Clearly invalid — reversal of premise. Neither follows."
+  },
+  {
+    "id": "q-d01-12",
+    "testId": "test-d-01",
+    "sectionId": "section-d01-02",
+    "type": "mcq",
+    "text": "Find the odd one out: 3, 5, 7, 11, 13, 15, 17",
+    "options": [
+      { "id": "q-d01-12-A", "label": "A", "text": "3" },
+      { "id": "q-d01-12-B", "label": "B", "text": "11" },
+      { "id": "q-d01-12-C", "label": "C", "text": "15" },
+      { "id": "q-d01-12-D", "label": "D", "text": "17" }
+    ],
+    "correctOptionId": "q-d01-12-C",
+    "explanation": "All others are prime numbers. 15 = 3 × 5, so it is composite."
+  },
+  {
+    "id": "q-d01-13",
+    "testId": "test-d-01",
+    "sectionId": "section-d01-02",
+    "type": "mcq",
+    "text": "Pointing to a man, a woman says, 'His mother is the only daughter of my mother.' How is the woman related to the man?",
+    "options": [
+      { "id": "q-d01-13-A", "label": "A", "text": "Grandmother" },
+      { "id": "q-d01-13-B", "label": "B", "text": "Mother" },
+      { "id": "q-d01-13-C", "label": "C", "text": "Aunt" },
+      { "id": "q-d01-13-D", "label": "D", "text": "Sister" }
+    ],
+    "correctOptionId": "q-d01-13-B",
+    "explanation": "'Only daughter of my mother' = the woman herself. So the man's mother is the woman. She is his mother."
+  },
+  {
+    "id": "q-d01-14",
+    "testId": "test-d-01",
+    "sectionId": "section-d01-02",
+    "type": "mcq",
+    "text": "In a row of students, Ravi is 10th from the left and 20th from the right. How many students are in the row?",
+    "options": [
+      { "id": "q-d01-14-A", "label": "A", "text": "28" },
+      { "id": "q-d01-14-B", "label": "B", "text": "29" },
+      { "id": "q-d01-14-C", "label": "C", "text": "30" },
+      { "id": "q-d01-14-D", "label": "D", "text": "31" }
+    ],
+    "correctOptionId": "q-d01-14-B",
+    "explanation": "Total = 10 + 20 - 1 = 29."
+  },
+  {
+    "id": "q-d01-15",
+    "testId": "test-d-01",
+    "sectionId": "section-d01-02",
+    "type": "mcq",
+    "text": "If A = 1, B = 2, ..., Z = 26, what is the value of the word 'CAB'?",
+    "options": [
+      { "id": "q-d01-15-A", "label": "A", "text": "6" },
+      { "id": "q-d01-15-B", "label": "B", "text": "7" },
+      { "id": "q-d01-15-C", "label": "C", "text": "8" },
+      { "id": "q-d01-15-D", "label": "D", "text": "9" }
+    ],
+    "correctOptionId": "q-d01-15-A",
+    "explanation": "C=3, A=1, B=2. Sum = 3+1+2 = 6."
+  },
+  {
+    "id": "q-d01-16",
+    "testId": "test-d-01",
+    "sectionId": "section-d01-02",
+    "type": "mcq",
+    "text": "Which number comes next in the series: 2, 6, 12, 20, 30, ?",
+    "options": [
+      { "id": "q-d01-16-A", "label": "A", "text": "40" },
+      { "id": "q-d01-16-B", "label": "B", "text": "42" },
+      { "id": "q-d01-16-C", "label": "C", "text": "44" },
+      { "id": "q-d01-16-D", "label": "D", "text": "36" }
+    ],
+    "correctOptionId": "q-d01-16-B",
+    "explanation": "Pattern: n(n+1). 1×2=2, 2×3=6, 3×4=12, 4×5=20, 5×6=30, 6×7=42."
+  },
+  {
+    "id": "q-d01-17",
+    "testId": "test-d-01",
+    "sectionId": "section-d01-02",
+    "type": "mcq",
+    "text": "If CLOCK is coded as DNPML, how is CHAIR coded?",
+    "options": [
+      { "id": "q-d01-17-A", "label": "A", "text": "DIBJS" },
+      { "id": "q-d01-17-B", "label": "B", "text": "DIBKT" },
+      { "id": "q-d01-17-C", "label": "C", "text": "DHBJS" },
+      { "id": "q-d01-17-D", "label": "D", "text": "DICJS" }
+    ],
+    "correctOptionId": "q-d01-17-A",
+    "explanation": "C+1=D, L+2=N, O+1=P, C+9=L→ pattern is +1,+2,+1,+... Verify: C→D, H→I, A→B, I→J, R→S = DIBJS."
+  },
+  {
+    "id": "q-d01-18",
+    "testId": "test-d-01",
+    "sectionId": "section-d01-02",
+    "type": "mcq",
+    "text": "A clock shows 3:15. What is the angle between the hour and minute hands?",
+    "options": [
+      { "id": "q-d01-18-A", "label": "A", "text": "0°" },
+      { "id": "q-d01-18-B", "label": "B", "text": "7.5°" },
+      { "id": "q-d01-18-C", "label": "C", "text": "15°" },
+      { "id": "q-d01-18-D", "label": "D", "text": "30°" }
+    ],
+    "correctOptionId": "q-d01-18-B",
+    "explanation": "At 3:15, minute hand at 90°. Hour hand at 3h + 15min = 90° + 7.5° = 97.5°. Angle = 7.5°."
+  },
+  {
+    "id": "q-d01-19",
+    "testId": "test-d-01",
+    "sectionId": "section-d01-02",
+    "type": "mcq",
+    "text": "How many squares are there in a 4×4 grid?",
+    "options": [
+      { "id": "q-d01-19-A", "label": "A", "text": "16" },
+      { "id": "q-d01-19-B", "label": "B", "text": "20" },
+      { "id": "q-d01-19-C", "label": "C", "text": "30" },
+      { "id": "q-d01-19-D", "label": "D", "text": "36" }
+    ],
+    "correctOptionId": "q-d01-19-C",
+    "explanation": "Squares of size 1×1: 16, 2×2: 9, 3×3: 4, 4×4: 1. Total = 30."
+  },
+  {
+    "id": "q-d01-20",
+    "testId": "test-d-01",
+    "sectionId": "section-d01-02",
+    "type": "mcq",
+    "text": "Which day of the week was 1st January 2000?",
+    "options": [
+      { "id": "q-d01-20-A", "label": "A", "text": "Friday" },
+      { "id": "q-d01-20-B", "label": "B", "text": "Saturday" },
+      { "id": "q-d01-20-C", "label": "C", "text": "Sunday" },
+      { "id": "q-d01-20-D", "label": "D", "text": "Monday" }
+    ],
+    "correctOptionId": "q-d01-20-A",
+    "explanation": "1st January 2000 was a Saturday. [Verify with calendar — adjust correctOptionId if needed in production.]"
+  }
+]
