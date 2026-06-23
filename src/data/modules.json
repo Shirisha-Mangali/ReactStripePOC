@@ -1,0 +1,45 @@
+[
+  {
+    "id": "module-01",
+    "title": "Ascent Module 01",
+    "slug": "ascent-module-01",
+    "description": "Foundational quantitative and verbal reasoning for competitive exam preparation.",
+    "status": "premium",
+    "price": 1999,
+    "stripePriceId": "price_1TkprA87hBSwXJ2H5PTfH4g5",
+    "coverImage": null,
+    "totalTests": 4,
+    "practiceTests": [
+      {
+        "id": "test-p-01",
+        "title": "Quantitative Reasoning",
+        "questionCount": 10,
+        "durationMinutes": 15,
+        "isPremium": false
+      }
+    ],
+    "domainTests": [
+      {
+        "id": "test-d-01",
+        "title": "Domain Test 1",
+        "questionCount": 20,
+        "durationMinutes": 30,
+        "isPremium": false
+      },
+      {
+        "id": "test-d-02",
+        "title": "Domain Test 2",
+        "questionCount": 20,
+        "durationMinutes": 30,
+        "isPremium": true
+      },
+      {
+        "id": "test-d-03",
+        "title": "Domain Test 3",
+        "questionCount": 20,
+        "durationMinutes": 30,
+        "isPremium": true
+      }
+    ]
+  }
+]

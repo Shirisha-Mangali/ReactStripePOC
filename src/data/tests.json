@@ -1,0 +1,135 @@
+[
+  {
+    "id": "test-p-01",
+    "moduleId": "module-01",
+    "title": "Quantitative Reasoning",
+    "slug": "quantitative-reasoning",
+    "type": "practice",
+    "isPremium": false,
+    "durationMinutes": 15,
+    "totalQuestions": 10,
+    "instructions": [
+      "This test contains 10 multiple choice questions.",
+      "Each question carries 1 mark. There is no negative marking.",
+      "You have 15 minutes to complete the test.",
+      "Do not refresh the page during the test.",
+      "Your answers are saved automatically as you navigate."
+    ],
+    "sections": [
+      {
+        "id": "section-p01-01",
+        "title": "Arithmetic & Number Systems",
+        "questionIds": ["q-p01-01", "q-p01-02", "q-p01-03", "q-p01-04", "q-p01-05"]
+      },
+      {
+        "id": "section-p01-02",
+        "title": "Algebra & Word Problems",
+        "questionIds": ["q-p01-06", "q-p01-07", "q-p01-08", "q-p01-09", "q-p01-10"]
+      }
+    ]
+  },
+  {
+    "id": "test-d-01",
+    "moduleId": "module-01",
+    "title": "Domain Test 1",
+    "slug": "domain-test-1",
+    "type": "domain",
+    "isPremium": false,
+    "durationMinutes": 30,
+    "totalQuestions": 20,
+    "instructions": [
+      "This test contains 20 multiple choice questions across 2 sections.",
+      "Each correct answer carries 1 mark.",
+      "Wrong answers carry -0.25 marks (negative marking applies).",
+      "You have 30 minutes to complete the test.",
+      "You can navigate between questions freely.",
+      "Submit before the timer expires."
+    ],
+    "sections": [
+      {
+        "id": "section-d01-01",
+        "title": "Quantitative Aptitude",
+        "questionIds": [
+          "q-d01-01", "q-d01-02", "q-d01-03", "q-d01-04", "q-d01-05",
+          "q-d01-06", "q-d01-07", "q-d01-08", "q-d01-09", "q-d01-10"
+        ]
+      },
+      {
+        "id": "section-d01-02",
+        "title": "Logical Reasoning",
+        "questionIds": [
+          "q-d01-11", "q-d01-12", "q-d01-13", "q-d01-14", "q-d01-15",
+          "q-d01-16", "q-d01-17", "q-d01-18", "q-d01-19", "q-d01-20"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "test-d-02",
+    "moduleId": "module-01",
+    "title": "Domain Test 2",
+    "slug": "domain-test-2",
+    "type": "domain",
+    "isPremium": true,
+    "durationMinutes": 30,
+    "totalQuestions": 20,
+    "instructions": [
+      "This is a premium test. Purchase the module to access.",
+      "This test contains 20 multiple choice questions across 2 sections.",
+      "Negative marking applies: -0.25 per wrong answer.",
+      "Duration: 30 minutes."
+    ],
+    "sections": [
+      {
+        "id": "section-d02-01",
+        "title": "Advanced Quantitative",
+        "questionIds": [
+          "q-d02-01", "q-d02-02", "q-d02-03", "q-d02-04", "q-d02-05",
+          "q-d02-06", "q-d02-07", "q-d02-08", "q-d02-09", "q-d02-10"
+        ]
+      },
+      {
+        "id": "section-d02-02",
+        "title": "Data Interpretation",
+        "questionIds": [
+          "q-d02-11", "q-d02-12", "q-d02-13", "q-d02-14", "q-d02-15",
+          "q-d02-16", "q-d02-17", "q-d02-18", "q-d02-19", "q-d02-20"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "test-d-03",
+    "moduleId": "module-01",
+    "title": "Domain Test 3",
+    "slug": "domain-test-3",
+    "type": "domain",
+    "isPremium": true,
+    "durationMinutes": 30,
+    "totalQuestions": 20,
+    "instructions": [
+      "This is a premium test. Purchase the module to access.",
+      "This test contains 20 multiple choice questions across 2 sections.",
+      "Negative marking applies: -0.25 per wrong answer.",
+      "Duration: 30 minutes."
+    ],
+    "sections": [
+      {
+        "id": "section-d03-01",
+        "title": "Verbal Reasoning",
+        "questionIds": [
+          "q-d03-01", "q-d03-02", "q-d03-03", "q-d03-04", "q-d03-05",
+          "q-d03-06", "q-d03-07", "q-d03-08", "q-d03-09", "q-d03-10"
+        ]
+      },
+      {
+        "id": "section-d03-02",
+        "title": "Critical Reasoning",
+        "questionIds": [
+          "q-d03-11", "q-d03-12", "q-d03-13", "q-d03-14", "q-d03-15",
+          "q-d03-16", "q-d03-17", "q-d03-18", "q-d03-19", "q-d03-20"
+        ]
+      }
+    ]
+  }
+]
