@@ -222,7 +222,7 @@ export default function TestAttemptPage() {
   }, [test?.id]);
 
   const handleExpire = useCallback(() => {
-    handleSubmit(true);
+    handleSubmit();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [answers]);
 
@@ -238,7 +238,7 @@ export default function TestAttemptPage() {
   const currentQuestion = orderedQuestions[currentQuestionIndex];
   const selectedOptionId = answers[currentQuestion.id] ?? null;
 
-  function handleSubmit(isAutoSubmit = false) {
+  function handleSubmit() {
     const timeTaken = (test!.durationMinutes * 60) - secondsRemaining;
     dispatch(submitAttempt({ timeTakenSeconds: timeTaken }));
     navigate(`/test/${test!.id}/result`);

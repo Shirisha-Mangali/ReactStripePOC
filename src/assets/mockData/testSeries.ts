@@ -1,4 +1,4 @@
-import { TestSeries } from "../../types/testSeries.types";
+import type { TestSeries } from "../../types/testSeries.types";
 
 export const testSeries: TestSeries[] = [
   {
